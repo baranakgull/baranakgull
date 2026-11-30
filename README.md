@@ -56,3 +56,8 @@ I work hands-on across the stack — from model and retrieval pipelines to backe
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 ![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=flat&logo=fortinet&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
+---
+
+### 🔒 Security
+Found a vulnerability in one of my projects? Please report it privately — see my [Security Policy](https://github.com/baranakgull/.github/blob/main/SECURITY.md).
