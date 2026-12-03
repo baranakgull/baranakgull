@@ -3,6 +3,8 @@
 Computer Engineer building **AI-powered applications**, with a focus on **AI assistants**, **software architecture** and **cybersecurity**.
 I work hands-on across the stack — from model and retrieval pipelines to backend services, containers and secure deployment.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hbaran-akgul)
+
 ### 🚀 Currently
 - Building **AI-powered applications** — voice assistants, RAG pipelines and automation tools
 - Deepening my knowledge of **software architecture** and system design
