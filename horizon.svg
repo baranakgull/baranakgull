@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 304" width="1120" height="304" role="img" aria-labelledby="title">
+<title id="title">Baran Akgül · Computer Engineer</title>
+<defs>
+ <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".45"><stop stop-color="#10112e"/><stop offset=".46" stop-color="#261964"/><stop offset=".74" stop-color="#792dcc"/><stop offset="1" stop-color="#ff7287"/></linearGradient>
+ <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff6ac"/><stop offset=".62" stop-color="#ffab57"/><stop offset="1" stop-color="#ff5a87"/></linearGradient>
+ <linearGradient id="ridge"><stop stop-color="#252575"/><stop offset=".42" stop-color="#5354ff"/><stop offset=".79" stop-color="#742ced"/><stop offset="1" stop-color="#bb338e"/></linearGradient>
+ <linearGradient id="front"><stop stop-color="#10112e"/><stop offset=".6" stop-color="#14165b"/><stop offset="1" stop-color="#331b87"/></linearGradient>
+ <clipPath id="edge"><rect width="1120" height="304" rx="22"/></clipPath>
+ <path id="star" d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8" fill="#fffadc"/>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1120" height="304" fill="url(#sky)"/>
+ <circle cx="876" cy="161" r="141" fill="#ff988e" opacity=".12"/>
+ <circle cx="876" cy="161" r="116" fill="url(#sun)"/>
+ <g fill="none" stroke="#ff80a3" stroke-width="3"><path d="M758 146h236m-235 12h234m-233 14h230m-224 14h220"/></g>
+ <g fill="#fff"><circle cx="639" cy="55" r="2"/><circle cx="590" cy="113" r="1.6"/><circle cx="772" cy="36" r="1.6"/><circle cx="1072" cy="88" r="2"/><circle cx="684" cy="112" r="1.3"/><circle cx="480" cy="51" r="1.5"/></g>
+ <use href="#star" x="714" y="75"/><use href="#star" x="1016" y="44"/><use href="#star" x="568" y="39"/>
+ <path fill="url(#ridge)" d="M423 304 646 171 689 190 776 127 860 192 921 161 944 176 1036 114 1120 152V304Z"/>
+ <path fill="#ff89ad" d="m689 190 87-63 84 65-86-47-16 16 4-12zm255-14 92-62 84 38-84-24-32 31 9-19z"/>
+ <path fill="#262184" d="m524 304 151-101 62 22 53-42 112 43 75-50 26 6 117-42v164z"/>
+ <path fill="url(#front)" d="M0 279Q324 309 512 250T823 244Q940 262 1120 174V304H0Z"/>
+ <g fill="none" stroke="#48f4dd" stroke-width="1.6">
+ <path d="M481 304Q653 195 831 253T1147 202"/><path opacity=".76" d="M518 304Q653 208 831 262T1150 212"/><path opacity=".56" d="M557 304Q673 221 831 271T1154 222"/><path opacity=".38" d="M594 304Q694 233 831 280T1158 232"/><path opacity=".25" d="M635 304Q700 246 831 289T1162 242"/>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+ <text x="61" y="83" font-size="18" font-weight="700" letter-spacing="4" fill="#61ffe0">COMPUTER ENGINEER</text>
+ <text x="55" y="169" font-size="81" font-weight="700" letter-spacing="-3" fill="#fff9ee">Baran Akgül</text>
+ <text x="61" y="221" font-size="22" fill="#e5e3ff">Applied AI  ·  Software architecture  ·  Security</text>
+ </g>
+</g>
+</svg>
