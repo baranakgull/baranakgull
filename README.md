@@ -14,13 +14,14 @@ I build voice assistants, retrieval systems and automation tools. My work spans 
 
 ## Architecture & system design
 
-I start with a question about failure. If a supplier updates a price while a proposal is under review, what should change?
+Whether I’m designing a web app, an AI assistant or an automation service, I start with three questions. Who can perform each action? Which component owns the data? What happens if a dependency fails?
 
-<img src="./visuals/architecture.svg" width="100%" alt="Example design. A proposal API sends revisions to a pricing module. The module saves a versioned estimate and queues an Excel export.">
+<img src="./visuals/architecture.svg" width="100%" alt="An HTTPS API routes requests to application services that use data stores and queue background jobs. Identity, least privilege and audit logs span the system.">
 
-I’d keep the approved estimate intact and calculate a new revision. The pricing rules stay independent of the API and Excel. If an export fails, a worker can retry it using the same revision without recalculating prices.
-
-**Engineering principles** · Security first, least privilege, SOLID and loosely coupled modules. I like to write a failing test for a business rule before implementing it.
+- **Modularity** — I use SOLID principles and explicit contracts to keep business rules independent of databases, frameworks and external APIs. I test those rules in isolation.
+- **Scale and performance** — I measure p95 latency and throughput to find bottlenecks before adding caches, queues or more service instances.
+- **Reliability** — I set timeouts and limit retries. If a client repeats a request after a timeout, the service should recognize it and avoid doing the work twice.
+- **Security by design** — I map trust boundaries and data flows, give each service only the permissions it needs and test what happens when access is denied.
 
 ## Project management & cost proposals
 
@@ -38,12 +39,14 @@ Suppose a caller asks, “When does the offer expire?” If the original offer a
 
 ## Cybersecurity
 
-For the voice assistant, my first security question is whether the caller may access the offer at all. I’d check permissions before retrieving any text and test that another customer’s documents stay out of the answer.
+I follow sensitive data from the first request through storage, background jobs and logs. One test I care about is whether a signed-in user can read another customer’s records by changing an ID. I check that boundary in the API, in exports and in AI retrieval.
 
 | Area | What I focus on |
 | --- | --- |
+| Identity & access | Least privilege, multi-factor authentication, session expiry and tenant isolation |
 | Web & API security | Object-level authorization, parameterized SQL, output encoding against XSS, CSRF protection, secure cookies and rate limits |
-| Network security | Packet analysis with Wireshark, FortiGate rule reviews and authorized testing with Nmap and Burp Suite |
+| Network security | HTTPS, network segmentation, packet analysis with Wireshark, FortiGate rule reviews and authorized testing with Nmap and Burp Suite |
+| Software supply chain | Secret scanning, dependency reviews, restricted CI permissions and signed commits |
 | AI & data privacy | Separating document content from instructions, limiting agent permissions and minimizing personal data in logs with KVKK and GDPR in mind |
 | Incident response | Recognizing suspicious activity, containing exposure, rotating affected credentials and verifying recovery |
 
