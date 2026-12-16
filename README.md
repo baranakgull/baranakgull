@@ -32,6 +32,8 @@ Suppose a caller asks, “When does the offer expire?” If the original offer a
 
 <img src="./visuals/delivery.svg" width="408" alt="Delivery — Docker, Linux and Azure"> <img src="./visuals/security.svg" width="408" alt="Security — Wireshark and Burp Suite">
 
-I use vector databases for retrieval, GitHub Actions for automated checks and FortiGate for network security.
+<img src="./visuals/workflow.svg" width="408" alt="Version control and CI — Git and GitHub Actions"> <img src="./visuals/testing.svg" width="408" alt="Automated testing — pytest and Vitest">
+
+I also use vector databases for retrieval and FortiGate for network security.
 
 [Explore my portfolio](https://baranakgull.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/hbaran-akgul)
