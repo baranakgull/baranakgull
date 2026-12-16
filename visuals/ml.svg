@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="112" viewBox="0 0 408 112" role="img" aria-labelledby="title">
+<title id="title">Machine learning · PyTorch · OpenCV</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".4">
+    <stop stop-color="#111535"/><stop offset=".58" stop-color="#231856"/><stop offset="1" stop-color="#421c70"/>
+  </linearGradient>
+</defs>
+<rect width="408" height="112" rx="16" fill="url(#sky)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<g transform="translate(53 56)">
+  <circle r="36" fill="#b2a1ff" fill-opacity=".1"/>
+  <path d="M0 -24l22 12v24l-22 12 -22 -12v-24zM0 24v-24l22 -12M0 0l-22 -12" fill="none" stroke="#b2a1ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="106" y="48" font-size="21" font-weight="700" fill="#b2a1ff">Machine learning</text>
+<text x="106" y="78" font-size="18" fill="#fffaff">PyTorch · OpenCV</text>
+<path d="M350 111Q375 100 407 66M370 112Q389 100 408 81M390 112L408 97" fill="none" stroke="#b2a1ff" opacity=".55"/>
+</g>
+</svg>
